@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>notheroes</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      font-size: 3em;
+      color: white;
+      position: relative;
+      animation: fadeIn 2s ease-out forwards;
+    }
+    h1::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: cyan;
+      animation: underline 2s ease-out forwards 2s;
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(-30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes underline {
+      0% { width: 0; }
+      100% { width: 100%; }
+    }
+    .glow {
+      text-shadow: 0 0 5px cyan, 0 0 10px cyan, 0 0 20px cyan;
+      animation: glowAnim 1.5s infinite alternate;
+    }
+    @keyframes glowAnim {
+      from { text-shadow: 0 0 5px cyan, 0 0 10px cyan, 0 0 20px cyan; }
+      to { text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff, 0 0 40px #00f0ff; }
+    }
+  </style>
+</head>
+<body>
+  <h1 class="glow">notheroes</h1>
+</body>
+</html>
